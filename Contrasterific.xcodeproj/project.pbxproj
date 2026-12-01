@@ -19,6 +19,7 @@
 		A10000000000000000000210 /* ReportSections.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000110 /* ReportSections.swift */; };
 		A10000000000000000000211 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000111 /* SettingsView.swift */; };
 		A10000000000000000000222 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000114 /* Assets.xcassets */; };
+		A10000000000000000000223 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000115 /* AppIcon.icon */; };
 		A10000000000000000000301 /* ContrastCore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000007 /* ContrastCore */; };
 /* End PBXBuildFile section */
 
@@ -38,6 +39,7 @@
 		A10000000000000000000112 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A10000000000000000000113 /* Contrasterific.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Contrasterific.entitlements; sourceTree = "<group>"; };
 		A10000000000000000000114 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000115 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -67,6 +69,7 @@
 				A10000000000000000000112 /* Info.plist */,
 				A10000000000000000000113 /* Contrasterific.entitlements */,
 				A10000000000000000000114 /* Assets.xcassets */,
+				A10000000000000000000115 /* AppIcon.icon */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -158,6 +161,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A10000000000000000000222 /* Assets.xcassets in Resources */,
+				A10000000000000000000223 /* AppIcon.icon in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

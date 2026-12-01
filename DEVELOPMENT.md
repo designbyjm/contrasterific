@@ -83,6 +83,10 @@ The default is `#` and uppercase. The hex fields show that same format when you 
 
 Translucent colors are flattened before the ratio. Foreground is placed over the background. A translucent background is placed over white, because the backdrop behind it is unknown. The flattened color is quantized to 8-bit sRGB, so the ratio matches the hex you copy.
 
+## App icon
+
+The icon is an Icon Composer file, `App/AppIcon.icon`, so macOS 26 and later render it with Liquid Glass. The back group holds the pink half, the halftone dots and the ink border, with no glass. The front group holds the circle and the ink lines, as glass with specular highlights and a soft shadow. Xcode builds a flat fallback for macOS 13 to 15 from the same file. The earlier flat PNG set is kept in `design/LegacyAppIcon.appiconset` for reference and is not part of the build.
+
 ## Screen Recording
 
 The eyedropper usually does not need Screen Recording permission. The app still includes a purpose string (`NSScreenCaptureUsageDescription`) in case macOS asks, or in case the loupe is black. The string tells you the sampled pixel stays on your Mac.
