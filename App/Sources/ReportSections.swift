@@ -9,9 +9,9 @@ struct DetailsPanel: View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .top, spacing: 24) {
                 ResultsColumn()
-                    .frame(width: 260, alignment: .topLeading)
+                    .frame(width: 290, alignment: .topLeading)
                 PreviewSection()
-                    .frame(width: 330, alignment: .topLeading)
+                    .frame(width: 300, alignment: .topLeading)
                 RecentColumn()
                     .frame(maxWidth: .infinity, alignment: .topLeading)
             }

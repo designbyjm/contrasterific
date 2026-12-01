@@ -41,8 +41,9 @@ struct SimpleBar: View {
                 onPick: { actions.pickBackground() },
                 pickShortcut: PopoverPick.background.display
             )
-            Spacer(minLength: 8)
             BarRatio(text: result.ratioText, color: Color(rgb: result.flattenedForeground))
+                .padding(.leading, 8)
+            Spacer(minLength: 8)
             WellButton(
                 systemName: model.showDetails ? "chevron.up" : "chevron.down",
                 help: model.showDetails ? "Hide details" : "Show details",

@@ -142,8 +142,9 @@ final class StatusItemController: NSObject, NSPopoverDelegate {
 
     private func updatePopoverHeight(_ height: CGFloat) {
         let clamped = min(max(height, Theme.barHeight), actions.maxHeight)
-        let size = NSSize(width: Theme.popoverWidth, height: clamped)
-        if abs(popover.contentSize.height - clamped) > 1 || abs(popover.contentSize.width - Theme.popoverWidth) > 1 {
+        let width = actions.currentWidth
+        let size = NSSize(width: width, height: clamped)
+        if abs(popover.contentSize.height - clamped) > 1 || abs(popover.contentSize.width - width) > 1 {
             popover.contentSize = size
         }
     }

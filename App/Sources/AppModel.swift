@@ -14,6 +14,8 @@ enum ColorSlot: Equatable {
 
 final class AppActions: ObservableObject {
     @Published var maxHeight: CGFloat = 720
+    /// The popover's current width. Collapsed it hugs the bar; expanded it is Theme.popoverWidth.
+    var currentWidth: CGFloat = Theme.popoverWidth
     var onContentHeight: (CGFloat) -> Void = { _ in }
     var pickForeground: () -> Void = {}
     var pickBackground: () -> Void = {}
@@ -72,8 +74,9 @@ final class AppModel: ObservableObject {
     private var copyTicket = 0
     private var isLoading = true
 
-    static let sampleForeground = ContrastColor(srgb8: 0xFC, green: 0x41, blue: 0x4A)
-    static let sampleBackground = ContrastColor(srgb8: 0x2D, green: 0x2D, blue: 0x31)
+    /// Electric yellow on deep violet: loud enough to sell the painted bar, and a clean AAA pass.
+    static let sampleForeground = ContrastColor(srgb8: 0xFF, green: 0xD6, blue: 0x0A)
+    static let sampleBackground = ContrastColor(srgb8: 0x3A, green: 0x0C, blue: 0xA3)
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults

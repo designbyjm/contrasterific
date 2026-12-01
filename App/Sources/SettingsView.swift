@@ -6,89 +6,101 @@ struct SettingsView: View {
     @EnvironmentObject private var actions: AppActions
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            group {
-                Toggle("Launch at login", isOn: launchBinding)
-                    .toggleStyle(.switch)
-                if let note = model.launchAtLoginNote {
-                    Text(note)
-                        .font(.system(size: 11))
-                        .foregroundStyle(.secondary)
-                        .fixedSize(horizontal: false, vertical: true)
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .firstTextBaseline) {
+                Text("Settings")
+                    .font(.system(size: 13, weight: .semibold))
+                Spacer(minLength: 8)
+                Button("Done") {
+                    model.showingSettings = false
                 }
-                Toggle("Menu bar shortcut", isOn: shortcutEnabledBinding)
-                    .toggleStyle(.switch)
-                HStack {
-                    Text("Shortcut")
-                    Spacer(minLength: 8)
-                    shortcutButton
-                }
-                .font(.system(size: 13))
-                if let warning = model.shortcutWarning {
-                    Text(warning)
-                        .font(.system(size: 11))
-                        .foregroundStyle(Theme.fail)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                Text("Control, Option, or Command is required. Esc cancels. Delete clears the shortcut.")
-                    .font(.system(size: 11))
-                    .foregroundStyle(.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
+                .controlSize(.small)
             }
 
-            group {
-                Text("Clipboard")
-                    .font(.system(size: 12, weight: .semibold))
-                Toggle("Include #", isOn: $model.copyStyle.includeHash)
-                    .toggleStyle(.switch)
-                Toggle("Uppercase", isOn: $model.copyStyle.uppercase)
-                    .toggleStyle(.switch)
-                HStack {
-                    Text("Copies as")
-                    Spacer(minLength: 8)
-                    Text(model.foregroundCopyText())
-                        .font(.system(size: 13, weight: .medium, design: .monospaced))
-                }
-                .font(.system(size: 13))
-                Text("Copy, and Copy both colors, use this format.")
-                    .font(.system(size: 11))
-                    .foregroundStyle(.secondary)
+            HStack(alignment: .top, spacing: 24) {
+                generalColumn
+                    .frame(width: 290, alignment: .topLeading)
+                clipboardColumn
+                    .frame(width: 300, alignment: .topLeading)
+                dataColumn
+                    .frame(maxWidth: .infinity, alignment: .topLeading)
             }
 
-            VStack(alignment: .leading, spacing: 8) {
-                Button("Reset sample colors") {
-                    model.resetSample()
-                }
-                .buttonStyle(.bordered)
-
-                Button("Clear recent pairs") {
-                    model.clearRecent()
-                }
-                .buttonStyle(.bordered)
-                .disabled(model.recent.isEmpty)
-
+            Divider()
+            HStack {
+                Text("Contrasterific 1.0.0. WCAG 2.x relative luminance in\u{00A0}sRGB.")
+                Spacer(minLength: 8)
                 Button("Quit Contrasterific") {
                     NSApp.terminate(nil)
                 }
-                .buttonStyle(.bordered)
+                .buttonStyle(.link)
             }
-
-            VStack(alignment: .leading, spacing: 3) {
-                Text("Contrasterific 1.0.0")
-                    .font(.system(size: 11, weight: .semibold))
-                Text("Contrast uses the WCAG 2.x sRGB relative luminance formula.")
-                    .font(.system(size: 11))
-                    .foregroundStyle(.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            .padding(.top, 2)
+            .font(.system(size: 11))
+            .foregroundStyle(.secondary)
         }
+        .padding(16)
         .onAppear {
             model.refreshLaunchAtLogin()
         }
         .onDisappear {
             actions.endRecording()
             model.cancelRecording()
+        }
+    }
+
+    private var generalColumn: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            SectionLabel(title: "General")
+                .padding(.bottom, 4)
+            SettingRow(title: "Launch at login") {
+                Toggle("Launch at login", isOn: launchBinding)
+            }
+            if let note = model.launchAtLoginNote {
+                Note(text: note)
+            }
+            SettingRow(title: "Menu bar shortcut") {
+                Toggle("Menu bar shortcut", isOn: shortcutEnabledBinding)
+            }
+            SettingRow(title: "Shortcut") {
+                shortcutButton
+            }
+            if let warning = model.shortcutWarning {
+                Note(text: warning, color: Theme.fail)
+            }
+            Note(text: "Click the shortcut, then press a new one. Esc\u{00A0}cancels.")
+        }
+    }
+
+    private var clipboardColumn: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            SectionLabel(title: "Clipboard")
+                .padding(.bottom, 4)
+            SettingRow(title: "Include #") {
+                Toggle("Include #", isOn: $model.copyStyle.includeHash)
+            }
+            SettingRow(title: "Uppercase") {
+                Toggle("Uppercase", isOn: $model.copyStyle.uppercase)
+            }
+            SettingRow(title: "Copies as") {
+                Text(model.foregroundCopyText())
+                    .font(.system(size: 12, weight: .medium, design: .monospaced))
+                    .foregroundStyle(.secondary)
+            }
+        }
+    }
+
+    private var dataColumn: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            SectionLabel(title: "Colors")
+            Button("Reset sample colors") {
+                model.resetSample()
+            }
+            .controlSize(.small)
+            Button("Clear recent pairs") {
+                model.clearRecent()
+            }
+            .controlSize(.small)
+            .disabled(model.recent.isEmpty)
         }
     }
 
@@ -134,13 +146,37 @@ struct SettingsView: View {
             }
         )
     }
+}
 
-    private func group<Content: View>(@ViewBuilder content: () -> Content) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            content()
+/// One settings line: label on the left, control on the right, a hairline between rows.
+private struct SettingRow<Control: View>: View {
+    let title: String
+    @ViewBuilder var control: () -> Control
+
+    var body: some View {
+        HStack(spacing: 8) {
+            Text(title)
+                .font(.system(size: 13))
+            Spacer(minLength: 8)
+            control()
+                .toggleStyle(.switch)
+                .controlSize(.small)
+                .labelsHidden()
         }
-        .padding(12)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color.primary.opacity(0.04), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+        .frame(minHeight: 32)
+        .overlay(alignment: .bottom) { Divider() }
+    }
+}
+
+private struct Note: View {
+    let text: String
+    var color: Color = .secondary
+
+    var body: some View {
+        Text(text)
+            .font(.system(size: 11))
+            .foregroundStyle(color)
+            .fixedSize(horizontal: false, vertical: true)
+            .padding(.top, 6)
     }
 }

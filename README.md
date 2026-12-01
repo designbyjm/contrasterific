@@ -6,7 +6,9 @@ It lives in the menu bar: there is no Dock icon and no main window. Click the sp
 
 Jacob McDaniel owns it. It requires macOS 13 or later. The interface is SwiftUI. The contrast math is a separate Swift package, ContrastCore, with unit tests that run on macOS and on Linux.
 
-The sample pair is foreground `#FC414A` on background `#2D2D31`. The ratio is **3.91:1**, badge **AA Large**. The headline in the details panel is "Passes AA from 18 pt, or 14 pt bold. Fails AAA."
+The sample pair is electric yellow `#FFD60A` on deep violet `#3A0CA3`. The ratio is **8.44:1**, badge **AAA**. Settings, Reset sample colors, brings it back.
+
+The earlier sample, `#FC414A` on `#2D2D31`, is still the worked example in the tests: **3.91:1**, badge **AA Large**, headline "Passes AA from 18 pt, or 14 pt bold. Fails AAA."
 
 ## Run it on your Mac
 
@@ -57,7 +59,7 @@ The default is `#` and uppercase. The hex fields show that same format when you 
 
 ## Using the popover
 
-**The bar.** The bar is painted with the pair you are checking: the bar is the background color and the ratio is drawn in the foreground color, so the ratio itself is the preview. The verdict badge, the two color fields and the buttons sit on solid wells, so they stay readable even when the pair fails. Left to right: verdict, Foreground, swap, Background, ratio, details chevron, settings.
+**The bar.** Collapsed, the popover is exactly as wide as the bar. The ratio sits 16 points after the Background field. The bar is painted with the pair you are checking: the bar is the background color and the ratio is drawn in the foreground color, so the ratio itself is the preview. The verdict badge, the two color fields and the buttons sit on solid wells, so they stay readable even when the pair fails. Left to right: verdict, Foreground, swap, Background, ratio, details chevron, settings.
 
 **Details.** The chevron drops a panel below the bar with three columns: Results, Preview, and Recent. The popover remembers whether details were open. Settings opens in the same space.
 
