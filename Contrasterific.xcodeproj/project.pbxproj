@@ -1,0 +1,315 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000201 /* ContrasterificMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000101 /* ContrasterificMain.swift */; };
+		A10000000000000000000202 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000102 /* AppModel.swift */; };
+		A10000000000000000000203 /* StatusItemController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000103 /* StatusItemController.swift */; };
+		A10000000000000000000204 /* HotkeyController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000104 /* HotkeyController.swift */; };
+		A10000000000000000000205 /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000105 /* LaunchAtLogin.swift */; };
+		A10000000000000000000206 /* ColorSampling.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000106 /* ColorSampling.swift */; };
+		A10000000000000000000207 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000107 /* Theme.swift */; };
+		A10000000000000000000208 /* PopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000108 /* PopoverView.swift */; };
+		A10000000000000000000209 /* ColorEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000109 /* ColorEditor.swift */; };
+		A10000000000000000000210 /* ReportSections.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000110 /* ReportSections.swift */; };
+		A10000000000000000000211 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000111 /* SettingsView.swift */; };
+		A10000000000000000000222 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000114 /* Assets.xcassets */; };
+		A10000000000000000000301 /* ContrastCore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000007 /* ContrastCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000006 /* Contrasterific.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Contrasterific.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000101 /* ContrasterificMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContrasterificMain.swift; sourceTree = "<group>"; };
+		A10000000000000000000102 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A10000000000000000000103 /* StatusItemController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusItemController.swift; sourceTree = "<group>"; };
+		A10000000000000000000104 /* HotkeyController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyController.swift; sourceTree = "<group>"; };
+		A10000000000000000000105 /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLogin.swift; sourceTree = "<group>"; };
+		A10000000000000000000106 /* ColorSampling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorSampling.swift; sourceTree = "<group>"; };
+		A10000000000000000000107 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A10000000000000000000108 /* PopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopoverView.swift; sourceTree = "<group>"; };
+		A10000000000000000000109 /* ColorEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorEditor.swift; sourceTree = "<group>"; };
+		A10000000000000000000110 /* ReportSections.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportSections.swift; sourceTree = "<group>"; };
+		A10000000000000000000111 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A10000000000000000000112 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000000000000000000113 /* Contrasterific.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Contrasterific.entitlements; sourceTree = "<group>"; };
+		A10000000000000000000114 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000301 /* ContrastCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000010 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000011 /* App */,
+				A10000000000000000000013 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000011 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000012 /* Sources */,
+				A10000000000000000000112 /* Info.plist */,
+				A10000000000000000000113 /* Contrasterific.entitlements */,
+				A10000000000000000000114 /* Assets.xcassets */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000012 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000101 /* ContrasterificMain.swift */,
+				A10000000000000000000102 /* AppModel.swift */,
+				A10000000000000000000103 /* StatusItemController.swift */,
+				A10000000000000000000104 /* HotkeyController.swift */,
+				A10000000000000000000105 /* LaunchAtLogin.swift */,
+				A10000000000000000000106 /* ColorSampling.swift */,
+				A10000000000000000000107 /* Theme.swift */,
+				A10000000000000000000108 /* PopoverView.swift */,
+				A10000000000000000000109 /* ColorEditor.swift */,
+				A10000000000000000000110 /* ReportSections.swift */,
+				A10000000000000000000111 /* SettingsView.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000013 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000006 /* Contrasterific.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000002 /* Contrasterific */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000009 /* Build configuration list for PBXNativeTarget "Contrasterific" */;
+			buildPhases = (
+				A10000000000000000000003 /* Sources */,
+				A10000000000000000000004 /* Frameworks */,
+				A10000000000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Contrasterific;
+			packageProductDependencies = (
+				A10000000000000000000007 /* ContrastCore */,
+			);
+			productName = Contrasterific;
+			productReference = A10000000000000000000006 /* Contrasterific.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				ORGANIZATIONNAME = "Jacob McDaniel";
+			};
+			buildConfigurationList = A1000000000000000000000A /* Build configuration list for PBXProject "Contrasterific" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000010;
+			packageReferences = (
+				A10000000000000000000008 /* XCLocalSwiftPackageReference "." */,
+			);
+			productRefGroup = A10000000000000000000013 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000002 /* Contrasterific */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000222 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000201 /* ContrasterificMain.swift in Sources */,
+				A10000000000000000000202 /* AppModel.swift in Sources */,
+				A10000000000000000000203 /* StatusItemController.swift in Sources */,
+				A10000000000000000000204 /* HotkeyController.swift in Sources */,
+				A10000000000000000000205 /* LaunchAtLogin.swift in Sources */,
+				A10000000000000000000206 /* ColorSampling.swift in Sources */,
+				A10000000000000000000207 /* Theme.swift in Sources */,
+				A10000000000000000000208 /* PopoverView.swift in Sources */,
+				A10000000000000000000209 /* ColorEditor.swift in Sources */,
+				A10000000000000000000210 /* ReportSections.swift in Sources */,
+				A10000000000000000000211 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Contrasterific.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jacobmcdaniel.contrasterific;
+				PRODUCT_NAME = Contrasterific;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A1000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Contrasterific.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jacobmcdaniel.contrasterific;
+				PRODUCT_NAME = Contrasterific;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A1000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A1000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000009 /* Build configuration list for PBXNativeTarget "Contrasterific" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000000B /* Debug */,
+				A1000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000000000000000000000A /* Build configuration list for PBXProject "Contrasterific" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000000D /* Debug */,
+				A1000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A10000000000000000000008 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ".";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A10000000000000000000007 /* ContrastCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000000000000000000008 /* XCLocalSwiftPackageReference "." */;
+			productName = ContrastCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A10000000000000000000001 /* Project object */;
+}

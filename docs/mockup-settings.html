@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Contrasterific settings mockup</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #e6e4e0; }
+  body { font-family: Inter, "Segoe UI", sans-serif; color: #1c1c1e; width: 460px; }
+  .menubar { height: 28px; background: rgba(246,246,246,.92); border-bottom: 1px solid rgba(0,0,0,.08); display: flex; justify-content: flex-end; align-items: center; padding-right: 8px; }
+  .status { width: 28px; height: 22px; border-radius: 5px; background: rgba(0,0,0,.08); display: grid; place-items: center; }
+  .split { width: 13px; height: 13px; border-radius: 50%; background: linear-gradient(90deg, #1c1c1e 50%, #f4f4f6 50%); }
+  .stage { position: relative; padding: 14px 10px 28px; display: flex; justify-content: flex-end; }
+  .popover {
+    position: relative; width: 360px;
+    background: #f4f4f6; border-radius: 14px;
+    box-shadow: 0 18px 50px rgba(0,0,0,.22), 0 0 0 .5px rgba(0,0,0,.12);
+    padding: 14px 16px 16px;
+  }
+  .arrow { position: absolute; top: -6px; right: 16px; width: 14px; height: 14px; background: #f4f4f6; transform: rotate(45deg); }
+  .back { font-size: 13px; font-weight: 600; height: 28px; display: flex; align-items: center; gap: 4px; }
+  .group { background: rgba(0,0,0,.04); border-radius: 10px; padding: 12px; margin-top: 14px; display: flex; flex-direction: column; gap: 10px; }
+  .row { display: flex; align-items: center; font-size: 13px; }
+  .row span:last-child, .switch { margin-left: auto; }
+  .switch { width: 32px; height: 18px; border-radius: 99px; background: #34c759; position: relative; }
+  .switch i { position: absolute; top: 1px; right: 1px; width: 16px; height: 16px; border-radius: 50%; background: white; }
+  .key { font-size: 12px; font-weight: 600; background: white; border: 1px solid rgba(0,0,0,.16); border-radius: 6px; padding: 5px 10px; display: inline-flex; align-items: center; gap: 1px; }
+  .key svg { width: 12px; height: 12px; display: block; }
+  .key b { font-weight: 600; margin-left: 1px; }
+  .hint { font-size: 11px; color: #6e6e73; line-height: 1.4; }
+  h3 { margin: 0; font-size: 12px; }
+  .mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-weight: 500; }
+  .btn { display: inline-block; font-size: 13px; background: white; border: 1px solid rgba(0,0,0,.16); border-radius: 6px; padding: 4px 10px; }
+  .actions { margin-top: 14px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+  .about { margin-top: 16px; font-size: 11px; }
+  .about p { margin: 3px 0 0; color: #6e6e73; line-height: 1.4; }
+</style>
+</head>
+<body>
+  <div class="menubar"><div class="status"><div class="split"></div></div></div>
+  <div class="stage">
+    <div class="popover">
+      <div class="arrow"></div>
+      <div class="back">‹ Settings</div>
+      <div class="group">
+        <div class="row">Launch at login<span class="switch"><i></i></span></div>
+        <div class="row">Menu bar shortcut<span class="switch"><i></i></span></div>
+        <div class="row">Shortcut<span class="key"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 8.2 L6 3.5 L10 8.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.8 2.6 H5.1 L8.7 9.2 M8.7 2.4 V9.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><b>C</b></span></div>
+        <div class="hint">Control, Option, or Command is required. Esc cancels. Delete clears the shortcut.</div>
+      </div>
+      <div class="group">
+        <h3>Clipboard</h3>
+        <div class="row">Include #<span class="switch"><i></i></span></div>
+        <div class="row">Uppercase<span class="switch"><i></i></span></div>
+        <div class="row">Copies as<span class="mono">#FC414A</span></div>
+        <div class="hint">Copy, and Copy both colors, use this format.</div>
+      </div>
+      <div class="actions">
+        <div class="btn">Reset sample colors</div>
+        <div class="btn">Clear recent pairs</div>
+        <div class="btn">Quit Contrasterific</div>
+      </div>
+      <div class="about">
+        <strong>Contrasterific 1.0.0</strong>
+        <p>Contrast uses the WCAG 2.x sRGB relative luminance formula.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
