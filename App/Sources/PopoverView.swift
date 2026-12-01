@@ -14,7 +14,7 @@ struct PopoverView: View {
 
     /// Collapsed, the popover hugs the bar. Expanded, the panel needs the full width.
     private var width: CGFloat {
-        expanded ? Theme.popoverWidth : min(barWidth, Theme.popoverWidth)
+        expanded ? max(Theme.popoverWidth, barWidth) : barWidth
     }
 
     var body: some View {

@@ -4,7 +4,7 @@ import SwiftUI
 
 enum Theme {
     /// One width for both views. Collapsed, the popover is just the bar; expanded, the details panel drops below it.
-    static let popoverWidth: CGFloat = 840
+    static let popoverWidth: CGFloat = 880
     static let barHeight: CGFloat = 56
 
     /// Solid ground for controls that sit on the painted bar, so they stay readable on any pair.

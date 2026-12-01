@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshot-details-light.png" width="860" alt="Contrasterific with details open: the painted bar, WCAG results for AA text, AAA text and UI components, a live type preview, and recent pairs">
+  <img src="docs/screenshot-bar-pass-light.png" width="860" alt="The Contrasterific bar under the menu bar, painted yellow on violet, showing AAA and a ratio of 8.50 to 1">
 </p>
 
 ## Why Contrasterific
@@ -32,10 +32,22 @@ Most contrast checkers make you open a website, paste two hex codes, and squint 
 - **Live type preview.** Set the size in pt or px and the weight, and it tells you whether that exact text passes.
 - **Built for flow.** A global shortcut (Control&#8209;Option&#8209;C), one&#8209;click hex copy, swap, and your last 8&nbsp;pairs.
 
-## Light and dark
+## Pass or fail, at a glance
+
+When a pair passes, the bar says so in the pair itself. Yellow on violet clears AAA at every&nbsp;size.
 
 <p align="center">
-  <img src="docs/screenshot-details-dark.png" width="860" alt="Contrasterific details panel in dark mode">
+  <img src="docs/screenshot-bar-pass-dark.png" width="860" alt="The Contrasterific bar in dark mode, yellow on violet, AAA at 8.50 to 1">
+</p>
+
+When it fails, the ratio nearly disappears into the background, and the details panel shows exactly what&nbsp;breaks.
+
+<p align="center">
+  <img src="docs/screenshot-fail-light.png" width="860" alt="Contrasterific details panel for gray 777777 on 888888 at 1.26 to 1: AA text, AAA text and UI components all fail">
+</p>
+
+<p align="center">
+  <img src="docs/screenshot-fail-dark.png" width="860" alt="The same failing pair in dark mode">
 </p>
 
 ## Install

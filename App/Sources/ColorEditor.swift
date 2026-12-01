@@ -168,6 +168,8 @@ private struct BarColorField: View {
             Text(title)
                 .font(.system(size: 11, weight: .medium))
                 .foregroundStyle(.secondary)
+                .lineLimit(1)
+                .fixedSize()
                 .padding(.trailing, 6)
                 .accessibilityHidden(true)
             TextField("#RRGGBB", text: Binding(get: { draft }, set: onEdit))
@@ -182,6 +184,7 @@ private struct BarColorField: View {
             pickButton
         }
         .frame(height: 34)
+        .fixedSize(horizontal: true, vertical: false)
         .background(Theme.well, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
         .overlay(
             RoundedRectangle(cornerRadius: 8, style: .continuous)
