@@ -6,7 +6,7 @@
     {
       "layers": [
         {
-          "glass": true,
+          "glass": false,
           "hidden": false,
           "image-name": "6 Ink.svg",
           "name": "Ink",
@@ -20,7 +20,7 @@
           }
         },
         {
-          "glass": true,
+          "glass": false,
           "hidden": false,
           "image-name": "5 Circle Pink.svg",
           "name": "Circle Pink",
@@ -34,7 +34,7 @@
           }
         },
         {
-          "glass": true,
+          "glass": false,
           "hidden": false,
           "image-name": "4 Circle Dots.svg",
           "name": "Circle Dots",
@@ -48,7 +48,7 @@
           }
         },
         {
-          "glass": true,
+          "glass": false,
           "hidden": false,
           "image-name": "3 Circle Cyan.svg",
           "name": "Circle Cyan",
@@ -62,17 +62,15 @@
           }
         }
       ],
-      "lighting": "combined",
       "shadow": {
-        "kind": "neutral",
-        "opacity": 0.5
+        "kind": "none",
+        "opacity": 0
       },
-      "specular": true,
+      "specular": false,
       "translucency": {
-        "enabled": true,
-        "value": 0.25
-      },
-      "blur-material": 0.2
+        "enabled": false,
+        "value": 0
+      }
     },
     {
       "layers": [

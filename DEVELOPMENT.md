@@ -85,7 +85,7 @@ Translucent colors are flattened before the ratio. Foreground is placed over the
 
 ## App icon
 
-The icon is an Icon Composer file, `App/AppIcon.icon`, so macOS 26 and later render it with Liquid Glass. The back group holds the pink half, the halftone dots and the ink border, with no glass. The front group holds the circle and the ink lines, as glass with specular highlights and a soft shadow. Xcode builds a flat fallback for macOS 13 to 15 from the same file. The earlier flat PNG set is kept in `design/LegacyAppIcon.appiconset` for reference and is not part of the build.
+The icon is an Icon Composer file, `App/AppIcon.icon`, with Liquid Glass turned off so it renders flat. The back group holds the pink half, the halftone dots and the ink border. The front group holds the circle and the ink lines. The border, ring and diagonal share one stroke weight. The border follows the outline macOS cuts icons to, so it stays the same width all the way around. Xcode builds the fallback for macOS 13 to 15 from the same file. The earlier PNG icon set is kept in `design/LegacyAppIcon.appiconset` for reference and is not part of the build.
 
 ## Screen Recording
 
