@@ -74,7 +74,11 @@ final class StatusItemController: NSObject, NSPopoverDelegate {
         actions.beginRecording = { [weak self] in self?.hotkeys.beginRecording() }
         actions.endRecording = { [weak self] in self?.hotkeys.endRecording() }
         actions.onContentHeight = { [weak self] height in
-            self?.updatePopoverHeight(height)
+            // Resize after SwiftUI finishes its layout pass. Resizing the popover from inside
+            // the pass re-enters NSHostingView layout, which AppKit skips with a warning.
+            DispatchQueue.main.async {
+                self?.updatePopoverHeight(height)
+            }
         }
         hotkeys.onPress = { [weak self] in
             self?.togglePopover()
