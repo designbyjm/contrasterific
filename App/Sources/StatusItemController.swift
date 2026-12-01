@@ -168,7 +168,15 @@ final class StatusItemController: NSObject, NSPopoverDelegate {
 
     private func applyIcon() {
         guard let button = statusItem.button else { return }
-        button.image = templateSymbol("circle.lefthalf.filled", pointSize: 15, weight: .medium, accessibilityDescription: "Contrasterific")
+        // The Swap mark as a template image, so macOS tints it for light, dark and highlighted menu bars.
+        if let glyph = NSImage(named: "MenuBarGlyph") {
+            glyph.isTemplate = true
+            glyph.size = NSSize(width: 18, height: 18)
+            glyph.accessibilityDescription = "Contrasterific"
+            button.image = glyph
+        } else {
+            button.image = templateSymbol("circle.lefthalf.filled", pointSize: 15, weight: .medium, accessibilityDescription: "Contrasterific")
+        }
         button.imagePosition = .imageOnly
     }
 
