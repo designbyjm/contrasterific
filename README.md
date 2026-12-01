@@ -54,10 +54,11 @@ When it fails, the ratio nearly disappears into the background, and the details 
 
 1. [Download Contrasterific.zip](https://github.com/designbyjm/contrasterific/releases/latest/download/Contrasterific.zip) and unzip it.
 2. Drag **Contrasterific.app** into your **Applications** folder.
-3. The first time, **right&#8209;click the app and choose Open**, then click Open again.
-4. Look for the Contrasterific icon in your menu bar, or press **Control&#8209;Option&#8209;C**.
+3. Open it. macOS will say it can&rsquo;t verify the app. Click **Done**.
+4. Open **System Settings, Privacy &amp; Security**, scroll down, and click **Open Anyway** next to Contrasterific. Enter your password and click **Open**.
+5. Look for the Contrasterific icon in your menu bar, or press **Control&#8209;Option&#8209;C**.
 
-Step 3 is needed because this build is not yet notarized by Apple, so macOS can&rsquo;t verify the developer. After the first launch it opens normally. If macOS still refuses, open **System Settings, Privacy &amp; Security** and click **Open Anyway**.
+Steps 3 and 4 happen only once. This build is not yet notarized by Apple, so macOS asks you to approve it the first&nbsp;time.
 
 ## How it checks
 
